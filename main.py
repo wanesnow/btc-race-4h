@@ -6,9 +6,9 @@ import sys
 DEFAULTS = {
     "model": "momentum",
     "fast": 16,
-    "slow": 96,
-    "entry_bps": 24,
-    "exit_bps": 12,
+    "slow": 48,
+    "entry_bps": 12,
+    "exit_bps": 20,
     "stop_bps": 160,
     "core_bps": 8000,
     "clip_bps": 1500,
